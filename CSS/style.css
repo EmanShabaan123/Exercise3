@@ -1,0 +1,204 @@
+div.one{
+    width: 300px;
+    position: relative;
+    overflow: hidden;
+}
+div.one img{
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: scale(1);
+    transition-duration: 2s;
+    transition-delay: 2s;
+}
+div.one:hover img{
+    transform: scale(1.5);
+}
+div.one .layout{
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: azure;
+    background-color: rgba(0, 121, 219, 0.4);
+    height: 100%;
+    text-align: center;
+    opacity: 0;
+    transition-duration: 2s;
+    transform: rotate(0deg) ;
+    overflow: hidden;
+}
+div.one .layout h2{
+      padding: 20px 0;
+      margin-bottom: 20px;
+      background-color: rgba(0, 32, 59, 0.4);
+}
+div.one:hover .layout{
+      opacity: 1;
+      transform: rotate(360deg);
+}
+div.one .layout h2 ,
+div.one .layout p {
+    position: relative;
+    top: 0;
+    left: 100%;
+}
+div.one:hover .layout h2 ,
+div.one:hover .layout p {
+    left: 0%;
+    transition-duration: 2s;
+    transition-delay: 4s;
+}
+div.one:hover .layout p {
+    transition-delay: 4.5s;
+}
+/* End header */
+div.box{
+     transform-style: preserve-3d;
+     width: 300px;
+     height: 430px;
+     position: relative;
+    transition-duration: 2s;
+}
+div.container div.box:hover{
+    transform: rotateY(180deg);   
+}
+div.front ,
+div.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    top: 0;
+    left: 0;
+    background-color: azure;
+}
+div.front img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+div.back{
+    transform: rotateY(-180deg);
+    text-align: center;
+    height: 100%;
+    color: azure;
+    overflow: hidden;
+    z-index: 1;
+}
+div.back h2{
+      padding: 15px 20px;
+      font-size: 30px;
+      height: 60px;
+      margin-bottom: 10px;
+      color: azure;
+      background-color: #122d4ab3;
+}
+div.back p{
+    line-height: 25px;
+}
+div.back h3{
+    margin-block: 20px;
+    color: rgb(96, 241, 0);
+}
+div.skill1 ,
+div.skill2 ,
+div.skill3 ,
+div.skill4{
+    width: 30%;
+    height: 50px;
+    padding: 15px;
+    background-color: rgb(96, 241, 0);
+    display: inline-block;
+    margin: 20px 20px;
+    opacity: 0;
+}
+div.back::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: block;
+    width: 0%;
+    height: 0%;
+    background-color: #2a3f55b3;
+    border-radius: 30%;
+    z-index: -1;
+    transform: translate(-50% , -50%);
+
+}
+div.back:hover::after{
+    width: 100%;
+    height: 100%;
+    transition-duration: 1.5s;
+    border-radius: 0%;
+}
+div.back  h2 ,
+div.back  p {
+    position: relative;
+    top: 0;
+    left: 100%;
+}
+div.back:hover  h2 ,
+div.back:hover p {
+    left: 0%;
+    transition-duration: 1.5s; 
+    transition-delay: 1.5s;
+}
+div.back:hover p{
+     transition-delay: 2s;
+}
+div.back h3 {
+    transform: scale(0.5);
+    opacity: 0;
+
+}
+div.back:hover h3 {
+    opacity: 1; 
+    transition-duration: 1s;
+    transition-delay: 3s;
+    transform: scale(1.2);
+}
+div.back .skill1{
+      opacity: 0;
+      transform: scale(0.5);
+     
+}
+div.back:hover .skill1{
+    opacity: 1; 
+    transition-duration: 0.8s;
+    transition-delay: 3.5s;
+    transform: scale(1);
+}
+div.back .skill2{
+      opacity: 0;
+      transform: scale(0.5);
+     
+}
+div.back:hover .skill2{
+    opacity: 1;
+    transform: scale(1);
+     transition-duration: 0.8s;
+      transition-delay: 3.8s;
+}
+div.back .skill3{
+      opacity: 0;
+      transform: scale(0.5);
+    
+}
+div.back:hover .skill3{
+    opacity: 1; 
+     transition-duration: 0.8s;
+      transition-delay: 4.1s;
+    transform: scale(1);
+}
+div.back .skill4{
+      opacity: 0;
+      transform: scale(0.5);
+
+}
+div.back:hover .skill4{
+    opacity: 1;   
+    transition-duration: 0.8s;
+    transition-delay: 4.4s;
+    transform: scale(1);
+}

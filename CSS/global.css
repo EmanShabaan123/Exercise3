@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+body{
+    perspective: 6000px;
+}
+h1{
+    width: 100%;
+    height: 40px;
+    color: azure;
+    text-align: center;
+    background-color: #09c;
+}
+div.container{
+    background: url(../Photos/background);
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
